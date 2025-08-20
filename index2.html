@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AstraAlive Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F7F3E9; /* Creamy White */
+            color: #1A1A1A; /* Black */
+        }
+        .text-deep-red {
+            color: #794515;
+        }
+        .bg-deep-red {
+            background-color: #794515;
+        }
+        .bg-creamy-white {
+            background-color: #EAE9E7;
+        }
+        .bg-gold {
+            background-color: #DAAD29;
+        }
+        .bg-subtle-blue {
+            background-color: #5B6F7B;
+        }
+        /* Custom pattern classes */
+        .pattern-zigzag {
+            background-image: linear-gradient(135deg, #1A1A1A 25%, transparent 25%), 
+                              linear-gradient(45deg, #1A1A1A 25%, transparent 25%), 
+                              linear-gradient(135deg, transparent 75%, #1A1A1A 75%), 
+                              linear-gradient(45deg, transparent 75%, #1A1A1A 75%);
+            background-size: 20px 20px;
+            background-position: 0 0, 10px 0, 10px -10px, 0px 10px;
+        }
+        .pattern-key {
+            background-image: 
+                linear-gradient(90deg, #1A1A1A 1px, transparent 1px), 
+                linear-gradient(180deg, #1A1A1A 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="bg-creamy-white text-[#1A1A1A]">
+    
+    <!-- Hero Section with Geometric Pattern -->
+    <header class="relative overflow-hidden pt-16 pb-32">
+        <!-- Zigzag Pattern as a background accent -->
+        <div class="absolute inset-0 z-0 opacity-10 pattern-zigzag"></div>
+        
+        <div class="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-deep-red">
+                Crafting Beauty in Every Line
+            </h1>
+            <p class="mt-4 text-lg sm:text-xl text-gray-700 max-w-2xl mx-auto">
+                Discover a world where timeless ceremonial attire meet modern design, inspired by cultural richness and artistic elegance.
+            </p>
+            <div class="mt-8 flex justify-center gap-4">
+                <a href="#features" class="bg-deep-red hover:bg-[#A96A39] text-white font-semibold py-3 px-8 rounded-full transition-all duration-300 shadow-lg transform hover:scale-105">
+                    Explore Now
+                </a>
+                <a href="#contact" class="bg-transparent border-2 border-deep-red text-deep-red font-semibold py-3 px-8 rounded-full transition-all duration-300 hover:bg-deep-red hover:text-white transform hover:scale-105">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 bg-creamy-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12 text-deep-red">Our Artistic Principles</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature Card 1 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 sm:p-8 transition-transform transform hover:scale-105">
+                    <div class="w-12 h-12 bg-deep-red rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 5.04L2 12l2.382 3.016A11.955 11.955 0 0112 21.056a11.955 11.955 0 018.618-5.04L22 12l-2.382-3.016z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-2">Inspired Design</h3>
+                    <p class="text-center text-gray-600">
+                        We draw from the rich history art to create unique and meaningful designs for your space.
+                    </p>
+                </div>
+
+                <!-- Feature Card 2 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 sm:p-8 transition-transform transform hover:scale-105">
+                    <div class="w-12 h-12 bg-gold rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-2">Timeless Craftsmanship</h3>
+                    <p class="text-center text-gray-600">
+                        Our pieces are crafted with precision, ensuring that every line and shape is perfect for a lasting finish.
+                    </p>
+                </div>
+
+                <!-- Feature Card 3 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 sm:p-8 transition-transform transform hover:scale-105">
+                    <div class="w-12 h-12 bg-subtle-blue rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-2">Vibrant art</h3>
+                    <p class="text-center text-gray-600">
+                        We use a palette of rich, earthy colors to create designs that feel both classic and contemporary.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section with different pattern -->
+    <section id="contact" class="bg-deep-red py-16 text-center text-white">
+        <!-- Key Pattern as a background accent -->
+        <div class="absolute inset-0 z-0 opacity-10 pattern-key"></div>
+        <div class="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-4">Ready to Transform Your Space?</h2>
+            <p class="text-lg mb-8 max-w-xl mx-auto">
+                Get in touch with our team of artists to discuss how we can bring your vision to life.
+            </p>
+            <a href="#" class="bg-gold hover:bg-[#B58E23] text-[#1A1A1A] font-bold py-3 px-8 rounded-full transition-all duration-300 shadow-lg transform hover:scale-105">
+                Start a Project
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-white text-center py-6">
+        <p class="text-sm">&copy; 2025 AstraAlive Studio. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
